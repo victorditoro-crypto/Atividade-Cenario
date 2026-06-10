@@ -1,0 +1,128 @@
+body {
+    padding-top: 70px;
+    transition: 0.4s;
+}
+
+.banner {
+    background: linear-gradient(rgba(44, 116, 209, 0.5),
+    rgba(0,0,0,.5)),
+    url('https://thumbs.dreamstime.com/b/paisagens-de-yosemite-46208063.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.banner p {
+    font-size: 1.2rem;
+}
+
+.card {
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0,0,0,.2);
+}
+
+.destaque {
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.destaque i {
+    font-size: 3rem;
+    color: #3e65a0;
+}
+
+.destaque:hover {
+    background: #f4f4f4;
+    transform: translateY(-8px);
+}
+
+#topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    border: none;
+    background: #0c3572;
+    color: white;
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    display: none;
+
+    z-index: 999;
+}
+
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .navbar {
+    background: #000 !important;
+}
+
+.dark-mode .destaque:hover {
+    background: #2a2a2a;
+}
+
+form {
+    max-width: 700px;
+}
+
+@media(max-width:768px){
+
+    .banner{
+        background:#0d2d5d;
+        height:350px;
+        text-align:center;
+        padding:20px;
+    }
+
+    .banner h1{
+        font-size:2rem;
+    }
+
+    .banner p{
+        font-size:1rem;
+    }
+
+    .container{
+        text-align:center;
+    }
+
+}
